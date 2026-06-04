@@ -1,0 +1,5 @@
+file_put_contents(
+    "../logs/audit_log.txt",
+    date("Y-m-d H:i:s") . " | " . $role . " | " . $action . PHP_EOL,
+    FILE_APPEND
+);
