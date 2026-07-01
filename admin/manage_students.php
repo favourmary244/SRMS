@@ -368,7 +368,7 @@ footer.main-footer {
         <a href="assign_lecturer.php">Assignments</a>
         <a href="enrollment_list.php">Enrollments</a>
         <a href="audit_logs.php">Logs</a>
-        <a href="logout.php" class="logout-link">Logout</a>
+        <a href="../logout.php" class="logout-link">Logout</a>
         
         <div class="user-profile">
             <div class="user-avatar">AD</div>

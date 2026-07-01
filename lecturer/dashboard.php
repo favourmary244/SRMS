@@ -315,7 +315,7 @@ footer.main-footer {
         <a href="dashboard.php" class="active">Dashboard</a>
         <a href="my_courses.php">My Courses</a>
         <a href="enter_results.php">Enter Results</a>
-        <a href="edit_results.php">Edit Results</a>
+        <a href="edit_result.php">Edit Results</a>
         <a href="grade_calculator.php">Grade Calculator</a>
         <a href="../logout.php" class="logout-link">Logout</a>
         
